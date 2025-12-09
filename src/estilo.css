@@ -1,0 +1,26 @@
+.contenido{
+    background-color: beige;
+}
+.lista{
+    list-style-type: circle;
+}
+.card-body{
+    background-color:rgb(169, 206, 179);
+}
+.text{
+    background-color: rgb(190, 226, 151);
+}
+.lista2{
+    list-style-type: none;
+    color: rgb(80, 45, 1);
+}
+.lista3{
+    list-style-type: none;
+}
+.lista4{
+    list-style-type: none;
+}
+.imag{
+    width: 300px;
+    height: 200px;
+}
